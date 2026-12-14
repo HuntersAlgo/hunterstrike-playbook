@@ -95,7 +95,7 @@ The same playbook is on the site at [huntersalgo.com/indicators/hunterstrike/pla
 
 ## How to get it
 
-HunterStrike is included in every HuntersAlgo plan alongside the strategies. It uses the same login and the same licence email, at no extra charge. Every plan covers all strategies and all indicators, and there is a free trial you can cancel any time.
+HunterStrike is included in every HuntersAlgo plan alongside the strategies. It uses the same login and the same licence email, at no extra charge. Every plan covers all strategies and all indicators, and you can cancel any time.
 
 Plans are at [huntersalgo.com/pricing](https://huntersalgo.com/pricing). The indicator page is at [huntersalgo.com/indicators/hunterstrike](https://huntersalgo.com/indicators/hunterstrike).
 
