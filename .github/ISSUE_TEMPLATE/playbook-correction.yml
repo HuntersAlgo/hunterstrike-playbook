@@ -1,0 +1,37 @@
+name: Playbook correction
+description: A rule, level name, chart caption or figure in the README or playbook is wrong or unclear.
+title: "Playbook: "
+labels: ["needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is public. Do not include your email, licence details, account numbers or screenshots that show them. For help installing or running HunterStrike, ask in the Discord.
+  - type: dropdown
+    id: file
+    attributes:
+      label: File
+      options:
+        - PLAYBOOK.md
+        - README.md
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section or chart
+      placeholder: "Scalps, 28 April 2026 caption"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the text. For a figure, show the arithmetic you used.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested wording
+      description: Optional.

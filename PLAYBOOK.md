@@ -48,10 +48,10 @@ Nine levels are set from the New York pre-market and held for the rest of the da
 A scalp is one rung. Enter on the break, target the next level, done. On NQ that is typically 25 to 40 points on a normal day, so roughly $500 to $800 a contract, or $50 to $80 on the MNQ micro. Those figures are the distance from one level to the next, not filled trades. The trade is over in ten to twenty minutes and you take the target in full.
 
 <p align="center"><img src="assets/scalp-800.webp" alt="NQ 1-minute chart for 28 April 2026. Price holds above Upper 1 through the morning, then a short entry is marked at 10:21 on a close under the level, with a stop just above it and a target at the Anchor reached at 10:34." width="720"></p>
-<p align="center"><sub>Scalp short, NQ, 28 April 2026. Price sat above Upper 1 all morning, then a bar closed under it at 10:21. Stop just above the level. The Anchor was reached 13 minutes later: 25.75 points, $515 on one NQ contract or $51 on one MNQ micro. Rendered from real NQ 1-minute bars. The figure is level to level, not a filled trade.</sub></p>
+<p align="center"><sub>Scalp short, NQ, 28 April 2026. Price sat above Upper 1 all morning, then a bar closed under it at 10:21. Stop just above the level. The Anchor was reached 13 minutes later: 25.75 points, $515 on one NQ contract or $51.50 on one MNQ micro. Rendered from real NQ 1-minute bars. The figure is level to level, not a filled trade.</sub></p>
 
 <p align="center"><img src="assets/scalp-long-800.webp" alt="NQ 1-minute chart for 12 June 2026. An annotation marks the first break above Upper 3 failing. A long entry is marked at 10:02 on the second break, with a stop below the level and a target at the Upper Edge reached at 10:17." width="720"></p>
-<p align="center"><sub>Scalp long, NQ, 12 June 2026. The first close above Upper 3 at 09:54 failed and price dropped straight back under. The second break at 10:02 held, and the Upper Edge was reached fifteen minutes later: 62.25 points, $1,245 on one NQ contract or $124 on one MNQ micro. Rendered from real NQ 1-minute bars. The figure is level to level, not a filled trade.</sub></p>
+<p align="center"><sub>Scalp long, NQ, 12 June 2026. The first close above Upper 3 at 09:54 failed and price dropped straight back under. The second break at 10:02 held, and the Upper Edge was reached fifteen minutes later: 62.25 points, $1,245 on one NQ contract or $124.50 on one MNQ micro. Rendered from real NQ 1-minute bars. The figure is level to level, not a filled trade.</sub></p>
 
 Taking the second break rather than the first is the single most useful habit in this playbook.
 
@@ -151,7 +151,7 @@ HunterStrike comes with every HuntersAlgo plan. Every plan covers all strategies
 
 ---
 
-Mirrored from huntersalgo.com on 30 September 2026. The site is the canonical version.
+Mirrored from huntersalgo.com, with later corrections. The site is the canonical version.
 
 HunterStrike draws levels and marks breaks. It does not place trades. Chart examples are rendered from historical data and are not a record of live results. Futures trading involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results. HuntersAlgo sells software and does not provide financial advice.
 

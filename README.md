@@ -1,3 +1,16 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="HunterStrike playbook: nine intraday levels, and how I trade them. HunterStrike draws levels and marks breaks; it places no trades." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://huntersalgo.com/">huntersalgo.com</a> ·
+  <a href="https://huntersalgo.com/indicators/hunterstrike">HunterStrike page</a> ·
+  <a href="https://github.com/HuntersAlgo/huntersalgo-setup">Setup docs</a> ·
+  <a href="https://github.com/HuntersAlgo/huntersalgo-results">Published test files</a> ·
+  <a href="https://github.com/HuntersAlgo/risk-calculators">Risk calculators</a> ·
+  <a href="https://huntersalgo.com/discord">Discord</a>
+</p>
+
 # HunterStrike
 
 HunterStrike is an indicator for NinjaTrader 8. It draws a ladder of nine intraday levels set from the New York pre-market and held all session, and it puts an arrow on every bar that closes through one.
@@ -6,8 +19,16 @@ It does not place trades. It draws the levels and marks the breaks. You trade th
 
 This repo is a mirror of the public HunterStrike page and its playbook on [huntersalgo.com](https://huntersalgo.com/indicators/hunterstrike). It holds the write-up and the chart examples. It does not hold the indicator.
 
+**[Read the playbook](PLAYBOOK.md)**: scalps and swings with chart examples, the days to skip, and the confluences that grade a setup.
+
 <p align="center"><img src="assets/hero-800.webp" alt="NQ 1-minute chart for 12 May 2026 with the HunterStrike levels drawn across it. A short entry is marked at 10:29 just under the Anchor, a stop above it, and a target at the Lower Edge reached at 11:06." width="720"></p>
-<p align="center"><sub>NQ, 12 May 2026. Entry on the Anchor break at 10:29, stop above it, then every lower rung in turn to the Lower Edge: 123 points, which is $2,460 on one NQ contract or $246 on one MNQ micro. Rendered from real bars, not a live screenshot.</sub></p>
+<p align="center"><sub>NQ, 12 May 2026. Entry on the Anchor break at 10:29, stop above it, then every lower rung in turn to the Lower Edge: 123 points, which is $2,460 on one NQ contract or $246 on one MNQ micro. The figure is level to level, not a filled trade. Rendered from real bars, not a live screenshot.</sub></p>
+
+## Quick start
+
+1. **Install.** Import the HuntersAlgo package once (Tools, then Import, then NinjaScript Add-On). HunterStrike appears in your indicator list next to the strategies.
+2. **Add to a chart.** Any instrument, one to five minute bars. Enter your licence email and leave Levels on Normal.
+3. **Wait for the open.** The ladder appears as the New York session starts. Trade the arrows by the [playbook](PLAYBOOK.md), in simulation first.
 
 ## What it draws
 
@@ -46,7 +67,7 @@ Scalps run one rung. Swings run the ladder.
 The trigger is the same. The hold is different.
 
 <p align="center"><img src="assets/scalp-800.webp" alt="NQ 1-minute chart for 28 April 2026. A short entry is marked at 10:21 on a close under Upper 1, a stop just above the level, and a target at the Anchor reached at 10:34." width="720"></p>
-<p align="center"><sub>Scalp. NQ, 28 April 2026. Entry on the close under Upper 1, stop just above it, Anchor reached 13 minutes later. One rung, 25.75 points: $515 on one NQ, $51 on one MNQ. Rendered from historical data, not a record of live results.</sub></p>
+<p align="center"><sub>Scalp. NQ, 28 April 2026. Entry on the close under Upper 1, stop just above it, Anchor reached 13 minutes later. One rung, 25.75 points: $515 on one NQ, $51.50 on one MNQ. Rendered from historical data, not a record of live results.</sub></p>
 
 <p align="center"><img src="assets/swing-800.webp" alt="NQ 1-minute chart for 28 July 2026. A long entry is marked at 11:13 just above the Anchor, a stop below it, a marker at each of Upper 1, Upper 2 and Upper 3, and a target at the Upper Edge reached at 11:45." width="720"></p>
 <p align="center"><sub>Swing. NQ, 28 July 2026. Entry on the Anchor reclaim at 11:13, a piece off at every rung, the last of it at the Upper Edge half an hour later. 169.5 points: $3,390 on one NQ, $339 on one MNQ. Rendered from historical data, not a record of live results.</sub></p>
@@ -62,12 +83,6 @@ This is the one decision.
 <p align="center"><sub>Flipped. NQ, 19 May 2026. Same bars, same session, the ladder read the other way: the Anchor moves and the rungs count in the opposite direction. Rendered from historical data.</sub></p>
 
 Leave it on Normal unless you want to read the day against the pre-market lean.
-
-## Up and running in three steps
-
-1. **Install.** Import the HuntersAlgo package once. HunterStrike appears in your indicator list next to the strategies.
-2. **Add to a chart.** Any instrument, any bar size. Enter your licence email and leave Levels on Normal.
-3. **Wait for the open.** The ladder appears as the New York session starts. Trade the arrows by the playbook.
 
 ## Questions
 
@@ -99,9 +114,11 @@ HunterStrike is included in every HuntersAlgo plan alongside the strategies. It 
 
 Plans are at [huntersalgo.com/pricing](https://huntersalgo.com/pricing). The indicator page is at [huntersalgo.com/indicators/hunterstrike](https://huntersalgo.com/indicators/hunterstrike).
 
+Spotted an error in the playbook or a chart caption? [Open a correction](https://github.com/HuntersAlgo/hunterstrike-playbook/issues/new/choose). Setup help is fastest in the [Discord](https://huntersalgo.com/discord).
+
 ---
 
-Mirrored from huntersalgo.com on 30 September 2026. The site is the canonical version.
+Mirrored from huntersalgo.com, with later corrections. The site is the canonical version.
 
 HunterStrike draws levels and marks breaks. It does not place trades. Chart examples are rendered from historical data and are not a record of live results. Futures trading involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results. HuntersAlgo sells software and does not provide financial advice.
 
